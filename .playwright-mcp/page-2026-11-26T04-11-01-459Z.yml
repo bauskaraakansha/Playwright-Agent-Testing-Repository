@@ -1,0 +1,443 @@
+- generic [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#content"
+  - banner "Site" [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - link [ref=f1e7] [cursor=pointer]:
+        - /url: https://sqatools.in/
+        - img "SQA Tools" [ref=f1e8]
+      - navigation "Primary" [ref=f1e9]:
+        - list [ref=f1e12]:
+          - listitem [ref=f1e13]:
+            - link "Python" [ref=f1e14] [cursor=pointer]:
+              - /url: https://sqatools.in/python-tutorials/
+            - list:
+              - listitem:
+                - link "Python Tutorial":
+                  - /url: https://sqatools.in/python-tutorials/
+              - listitem:
+                - link "Python Practice Exercises":
+                  - /url: https://sqatools.in/python-practice-exercises/
+              - listitem:
+                - link "Basic Programs":
+                  - /url: https://sqatools.in/python-basic-programs/
+              - listitem:
+                - link "If-Else Programs":
+                  - /url: https://sqatools.in/python-if-else-practice-programs/
+              - listitem:
+                - link "Loop Programs":
+                  - /url: https://sqatools.in/python-loops-programs/
+              - listitem:
+                - link "String Programs":
+                  - /url: https://sqatools.in/python-string-programs-exercises-examples/
+              - listitem:
+                - link "List Programs":
+                  - /url: https://sqatools.in/python-list-programs/
+              - listitem:
+                - link "Tuple Programs":
+                  - /url: https://sqatools.in/python-tuple-programs/
+              - listitem:
+                - link "Dictionary Programs":
+                  - /url: https://sqatools.in/python-dictionary-programs/
+              - listitem:
+                - link "Set Programs":
+                  - /url: https://sqatools.in/python-set-programs-exercises/
+              - listitem:
+                - link "Function Programs":
+                  - /url: https://sqatools.in/python-function-programs/
+              - listitem:
+                - link "File Handling Programs":
+                  - /url: https://sqatools.in/python-file-handling-programs/
+              - listitem:
+                - link "OS Module Programs":
+                  - /url: https://sqatools.in/python-os-module-programs-exercises/
+              - listitem:
+                - link "OOPS Programs":
+                  - /url: https://sqatools.in/python-oops-programs-for-practice/
+              - listitem:
+                - link "NumPy Programs":
+                  - /url: https://sqatools.in/python-numpy-programs-exercises/
+              - listitem:
+                - link "Pandas Programs":
+                  - /url: https://sqatools.in/python-pandas-programs-exercises/
+          - listitem [ref=f1e18]:
+            - link "JavaScript" [ref=f1e19] [cursor=pointer]:
+              - /url: https://sqatools.in/javascript-tutorial/
+            - list:
+              - listitem:
+                - link "JavaScript Tutorial":
+                  - /url: https://sqatools.in/javascript-tutorial/
+              - listitem:
+                - link "Install Node.js and VS Code":
+                  - /url: https://sqatools.in/install-javascript-nodejs-vscode/
+              - listitem:
+                - link "JavaScript Practice Programs":
+                  - /url: https://sqatools.in/javascript-variables-practice-programs/
+              - listitem:
+                - link "JavaScript Cheat Sheet":
+                  - /url: https://sqatools.in/javascript-cheat-sheet/
+          - listitem [ref=f1e23]:
+            - link "SQL" [ref=f1e24] [cursor=pointer]:
+              - /url: https://sqatools.in/sql-tutorial/
+            - list:
+              - listitem:
+                - link "SQL Tutorial (69 lessons)":
+                  - /url: https://sqatools.in/sql-tutorial/
+              - listitem:
+                - link "SQL Joins":
+                  - /url: https://sqatools.in/sql-joins-tutorial/
+              - listitem:
+                - link "Window Functions":
+                  - /url: https://sqatools.in/sql-window-functions-tutorial/
+              - listitem:
+                - 'link "Project: E-commerce Sales Analysis"':
+                  - /url: https://sqatools.in/sql-project-ecommerce-sales-analysis/
+              - listitem:
+                - 'link "Project: Library Management"':
+                  - /url: https://sqatools.in/sql-project-library-management-system/
+              - listitem:
+                - 'link "Project: HR & Payroll Analytics"':
+                  - /url: https://sqatools.in/sql-project-hr-payroll-analytics/
+              - listitem:
+                - 'link "Project: Banking Transactions"':
+                  - /url: https://sqatools.in/sql-project-banking-transactions/
+              - listitem:
+                - 'link "Project: QA Test Results Tracker"':
+                  - /url: https://sqatools.in/sql-project-qa-test-results-tracker/
+          - listitem [ref=f1e28]:
+            - link "Automation" [ref=f1e29] [cursor=pointer]:
+              - /url: https://sqatools.in/playwright-tutorial/
+            - list:
+              - listitem:
+                - link "Playwright with TypeScript":
+                  - /url: https://sqatools.in/playwright-tutorial/
+              - listitem:
+                - link "Playwright with Python":
+                  - /url: https://sqatools.in/playwright-python-tutorial/
+              - listitem:
+                - link "Selenium with Python":
+                  - /url: https://sqatools.in/python-selenium-tutorials/
+              - listitem:
+                - link "Playwright Training Notes":
+                  - /url: https://sqatools.in/playwright-training-notes/
+          - listitem [ref=f1e33]:
+            - link "API Testing" [ref=f1e34] [cursor=pointer]:
+              - /url: https://sqatools.in/api-testing-tutorial/
+            - list:
+              - listitem:
+                - link "API Testing Tutorial":
+                  - /url: https://sqatools.in/api-testing-tutorial/
+              - listitem:
+                - link "What Is API Testing?":
+                  - /url: https://sqatools.in/what-is-api-testing/
+              - listitem:
+                - link "HTTP Status Codes":
+                  - /url: https://sqatools.in/http-status-codes/
+              - listitem:
+                - link "Postman Tutorial":
+                  - /url: https://sqatools.in/postman-tutorial/
+              - listitem:
+                - link "SoapUI Tutorial":
+                  - /url: https://sqatools.in/soapui-tutorial/
+              - listitem:
+                - link "API Security Testing (OWASP)":
+                  - /url: https://sqatools.in/api-security-testing-owasp/
+              - listitem:
+                - link "Playwright API Automation":
+                  - /url: https://sqatools.in/playwright-apirequestcontext/
+              - listitem:
+                - link "API Testing Project":
+                  - /url: https://sqatools.in/api-project-user-directory-playwright/
+          - listitem [ref=f1e38]:
+            - link "AI for Testers" [ref=f1e39] [cursor=pointer]:
+              - /url: https://sqatools.in/ai-for-software-testers/
+            - list:
+              - listitem:
+                - link "AI for Software Testers Course":
+                  - /url: https://sqatools.in/ai-for-software-testers/
+              - listitem:
+                - link "Prompt Engineering for Testers":
+                  - /url: https://sqatools.in/prompt-engineering-for-software-testers/
+              - listitem:
+                - link "How to Test AI Applications":
+                  - /url: https://sqatools.in/how-to-test-ai-applications/
+              - listitem:
+                - link "Testing AI Agents":
+                  - /url: https://sqatools.in/testing-ai-agents/
+              - listitem:
+                - link "What Is an MCP Server?":
+                  - /url: https://sqatools.in/what-is-mcp-server-for-testers/
+              - listitem:
+                - link "Build an AI Agent from Scratch":
+                  - /url: https://sqatools.in/build-qa-ai-agent-from-scratch/
+              - listitem:
+                - link "QA Automation AI Agent Project":
+                  - /url: https://sqatools.in/qa-automation-ai-agent-project/
+              - listitem:
+                - link "Claude Architect Certification":
+                  - /url: https://sqatools.in/claude-certification-tutorial/
+              - listitem:
+                - link "Claude Developer Certification":
+                  - /url: https://sqatools.in/claude-developer-certification-tutorial/
+          - listitem [ref=f1e43]:
+            - link "Practice" [ref=f1e44] [cursor=pointer]:
+              - /url: https://sqatools.in/automation-practice-page/
+            - list:
+              - listitem:
+                - link "Automation Practice Page":
+                  - /url: https://sqatools.in/automation-practice-page/
+              - listitem:
+                - link "Playwright Practice":
+                  - /url: https://sqatools.in/playwright-testing-practice/
+              - listitem:
+                - link "API Testing Practice":
+                  - /url: https://sqatools.in/api-testing-practice/
+              - listitem:
+                - link "Dummy E-commerce Website":
+                  - /url: https://sqatools.in/dummy-ecommerce-website/
+              - listitem:
+                - link "Dummy Banking Website":
+                  - /url: https://sqatools.in/dummy-banking-website/
+              - listitem:
+                - link "Dummy Booking Website":
+                  - /url: https://sqatools.in/dummy-booking-website/
+          - listitem [ref=f1e48]:
+            - link "Interview Prep" [ref=f1e49] [cursor=pointer]:
+              - /url: https://sqatools.in/playwright-mock-interview/
+            - list:
+              - listitem:
+                - link "Playwright Mock Interview":
+                  - /url: https://sqatools.in/playwright-mock-interview/
+              - listitem:
+                - link "Playwright Python Mock Interview":
+                  - /url: https://sqatools.in/playwright-python-mock-interview/
+              - listitem:
+                - link "JavaScript Interview Questions":
+                  - /url: https://sqatools.in/javascript-interview-questions-and-answers/
+              - listitem:
+                - link "JavaScript Coding Programs":
+                  - /url: https://sqatools.in/javascript-coding-interview-programs/
+              - listitem:
+                - link "Python MCQ":
+                  - /url: https://sqatools.in/python-mcq-questions/
+              - listitem:
+                - link "SQL Interview Questions":
+                  - /url: https://sqatools.in/sql-mysql-scenario-based-interview-questions/
+              - listitem:
+                - link "Git & GitHub Interview Questions":
+                  - /url: https://sqatools.in/github-interview-questions-answers/
+              - listitem:
+                - link "LLM Testing Interview Questions":
+                  - /url: https://sqatools.in/llm-testing-interview-questions/
+              - listitem:
+                - link "Claude Developer Mock Tests":
+                  - /url: https://sqatools.in/claude-developer-mock-tests/
+              - listitem:
+                - link "ISTQB Sample Papers":
+                  - /url: https://sqatools.in/istqb-ctfl-sample-paper-1/
+          - listitem [ref=f1e53]:
+            - link "More" [ref=f1e54] [cursor=pointer]:
+              - /url: https://sqatools.in/blogs/
+            - list:
+              - listitem:
+                - link "Git & GitHub Tutorial":
+                  - /url: https://sqatools.in/git-github-tutorial/
+              - listitem:
+                - link "GitHub Actions Tutorial":
+                  - /url: https://sqatools.in/github-actions-complete-roadmap/
+              - listitem:
+                - link "Git Cheat Sheet":
+                  - /url: https://sqatools.in/git-cheat-sheet/
+              - listitem:
+                - link "ISTQB Foundation Guide":
+                  - /url: https://sqatools.in/istqb-foundation-level-certification/
+              - listitem:
+                - link "ISTQB Study Plan":
+                  - /url: https://sqatools.in/istqb-ctfl-preparation-guide/
+              - listitem:
+                - link "ISTQB Chapter Notes":
+                  - /url: https://sqatools.in/istqb-ctfl-chapter-1-fundamentals-of-testing/
+              - listitem:
+                - link "Blog":
+                  - /url: https://sqatools.in/blogs/
+              - listitem:
+                - link "Jobs":
+                  - /url: https://sqatools.in/jobs/
+              - listitem:
+                - link "My Dashboard (free login)":
+                  - /url: https://sqatools.in/dashboard/
+              - listitem:
+                - link "⭐ SQA Tools Pro":
+                  - /url: https://sqatools.in/pro/
+                  - img "⭐"
+                  - text: SQA Tools Pro
+  - main [ref=f1e61]:
+    - article [ref=f1e62]:
+      - generic [ref=f1e63]:
+        - heading "Dummy Booking Website" [level=1] [ref=f1e65]
+        - generic [ref=f1e66]:
+          - paragraph [ref=f1e67]:
+            - text: "Practice end-to-end flight booking for automation testing: log in, search flights, pick a flight and seats, enter passenger details and pay with dummy test data. Every element has a stable"
+            - code [ref=f1e68]: id
+            - text: and
+            - code [ref=f1e69]: data-testid
+            - text: for Selenium and Playwright practice.
+          - generic [ref=f1e70]:
+            - generic [ref=f1e71]: Advertisement
+            - insertion [ref=f1e73]:
+              - iframe [ref=f1e75]:
+                - generic [ref=f4e1]:
+                  - generic [ref=f4e9]:
+                    - link [ref=f4e10] [cursor=pointer]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CAChuQrEHa6HpOYW1mNMP3uvLgAG5mqKgiwGIvJunpxawkB8QASC1y79-YOWCgIC8DqABz4LvwgPIAQGoAwHIA8sEqgSPAk_Qp5ZAMJ6c_sD9NEjsuLGcChJTd0sItUbeDccrS-IiWPqCU3GQtf3vCRDdNUlmDx9aueoaws4E9gQT4M_WmlSmVf_to6rhNlQubhvO2FZ5L7uGYTc7l2YVZKPc_v_LG5gIl0UYrUJJlmjEoKNC_cEQA77gYt8WFmcKjCr2j09O9NAzbtHBnNRiVv2qjZbHNJabXb0ff4gUIg61bLBqoUqNsreBLcb5DVnv0foWPg-MiOOmrFpGhR1E7A7-EN9w-r_cBs1JuTsWgFGDcuqLuWNzf8DG-N7AjJOb1jAwdVsP-QNPQGnLdDQNVPL0EuQ1Zg8GBBCC0VjJ101OeEvPg6ngLGhxlnJ5WuR4-ufE69HABIr205PwBYgFyYKhuluAB-iLgzmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB7rwsQKoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgH2LaxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WJnaroTipJgDYAGxCQ8utIVACbpOgAoBmAsByAsBogwLKgYKBPbysQKQAQGqDQJJTsgNAeoNEwjGla-E4qSYAxWFGmYEHd71EhDwDQKIDgnYEw3QFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxMjA5NjUyODQ4UAa6FwYIATgBSAGqGBcJAAAAAOB4_kASCjEyMDk2NTI4NDgYAbIYCRICvlAYASIBANAYAegYAYAZA8IZAggB&ae=1&gclid=EAIaIQobChMIoZKvhOKkmAMVhRpmBB3e9RIQEAEYASAAEgJpdvD_BwE&num=1&cid=CAQSsgIAogo4deKYTkGD-A21bLJnOjRBUd7ZUM8CFZugzh1wfbZONiM3I4j-FEyIokJkSAf70wUuGRJRUg_0rzuEr7lUjxSwE8bxgiaeTwVzBAwBxjk3Kd9pAqg6MoaUA5K3Yjc_YeKFDG6mjGtHBrcD1v7Zv3wSzHM7Dj3jQL17oQ_Yize8uU7e1IkVXYQCG2vVI_vNTCDcul-LZL9LWOkiz1lgY_SuC4-xncx24vzW1hrF0GHnqb0HCFRNCjKZLikjb84fKGwVsG6ztT0s_1pAxutu1xPlQHG_zfK_Lmcx-Qygib9j7Vy4wOZJL0vzn-660Y3wcIK5UPzdYhrttXicf0nfaL3BUQfgqgq9yLE_-PIxBRN726699fxZ2jdNM5-sq0yXoRhRvk5WrYkRuFuhXhtZ2NoYAQ&sig=AOD64_0lAI-hvf-Wz2JqfYBubEPSjtwEng&rf=1&nb=19&adurl=https://www.altium.com/promotions/orcad-to-agile-teams%3FtrackingId%3Dpm21%26utm_medium%3Dcross-network%26utm_source%3Dgoogle%26utm_campaign%3DADV%257CGOOGLE%257CLEADS%257CDEMAND%257CAltium%2520Agile%2520Teams%257CCOMPETITOR%257C--Orcad%257CIND-EN%257Cv1.0%257C11-25-2026%26gbraid%3D0AAAAADhbwU__vGaLfsn1Oa5JL-iVmYUlq%26utm_content%3D832813908692%26utm_term%3D%26utm_id%3D24549802313%26gad_source%3D5%26gad_campaignid%3D24549802313%26gclid%3DEAIaIQobChMIoZKvhOKkmAMVhRpmBB3e9RIQEAEYASAAEgJpdvD_BwE
+                    - generic "Altium" [ref=f4e12]:
+                      - link "See Part Availability Next to…" [ref=f4e13] [cursor=pointer]:
+                        - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CAChuQrEHa6HpOYW1mNMP3uvLgAG5mqKgiwGIvJunpxawkB8QASC1y79-YOWCgIC8DqABz4LvwgPIAQGoAwHIA8sEqgSPAk_Qp5ZAMJ6c_sD9NEjsuLGcChJTd0sItUbeDccrS-IiWPqCU3GQtf3vCRDdNUlmDx9aueoaws4E9gQT4M_WmlSmVf_to6rhNlQubhvO2FZ5L7uGYTc7l2YVZKPc_v_LG5gIl0UYrUJJlmjEoKNC_cEQA77gYt8WFmcKjCr2j09O9NAzbtHBnNRiVv2qjZbHNJabXb0ff4gUIg61bLBqoUqNsreBLcb5DVnv0foWPg-MiOOmrFpGhR1E7A7-EN9w-r_cBs1JuTsWgFGDcuqLuWNzf8DG-N7AjJOb1jAwdVsP-QNPQGnLdDQNVPL0EuQ1Zg8GBBCC0VjJ101OeEvPg6ngLGhxlnJ5WuR4-ufE69HABIr205PwBYgFyYKhuluAB-iLgzmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB7rwsQKoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgH2LaxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WJnaroTipJgDYAGxCQ8utIVACbpOgAoBmAsByAsBogwLKgYKBPbysQKQAQGqDQJJTsgNAeoNEwjGla-E4qSYAxWFGmYEHd71EhDwDQKIDgnYEw3QFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxMjA5NjUyODQ4UAa6FwYIATgBSAGqGBcJAAAAAOB4_kASCjEyMDk2NTI4NDgYAbIYCRICvlAYASIBANAYAegYAYAZA8IZAggB&ae=1&gclid=EAIaIQobChMIoZKvhOKkmAMVhRpmBB3e9RIQEAEYASAAEgJpdvD_BwE&num=1&cid=CAQSsgIAogo4deKYTkGD-A21bLJnOjRBUd7ZUM8CFZugzh1wfbZONiM3I4j-FEyIokJkSAf70wUuGRJRUg_0rzuEr7lUjxSwE8bxgiaeTwVzBAwBxjk3Kd9pAqg6MoaUA5K3Yjc_YeKFDG6mjGtHBrcD1v7Zv3wSzHM7Dj3jQL17oQ_Yize8uU7e1IkVXYQCG2vVI_vNTCDcul-LZL9LWOkiz1lgY_SuC4-xncx24vzW1hrF0GHnqb0HCFRNCjKZLikjb84fKGwVsG6ztT0s_1pAxutu1xPlQHG_zfK_Lmcx-Qygib9j7Vy4wOZJL0vzn-660Y3wcIK5UPzdYhrttXicf0nfaL3BUQfgqgq9yLE_-PIxBRN726699fxZ2jdNM5-sq0yXoRhRvk5WrYkRuFuhXhtZ2NoYAQ&sig=AOD64_0lAI-hvf-Wz2JqfYBubEPSjtwEng&rf=1&nb=0&adurl=https://www.altium.com/promotions/orcad-to-agile-teams%3FtrackingId%3Dpm21%26utm_medium%3Dcross-network%26utm_source%3Dgoogle%26utm_campaign%3DADV%257CGOOGLE%257CLEADS%257CDEMAND%257CAltium%2520Agile%2520Teams%257CCOMPETITOR%257C--Orcad%257CIND-EN%257Cv1.0%257C11-25-2026%26gbraid%3D0AAAAADhbwU__vGaLfsn1Oa5JL-iVmYUlq%26utm_content%3D832813908692%26utm_term%3D%26utm_id%3D24549802313%26gad_source%3D5%26gad_campaignid%3D24549802313%26gclid%3DEAIaIQobChMIoZKvhOKkmAMVhRpmBB3e9RIQEAEYASAAEgJpdvD_BwE
+                    - link [ref=f4e15] [cursor=pointer]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CAChuQrEHa6HpOYW1mNMP3uvLgAG5mqKgiwGIvJunpxawkB8QASC1y79-YOWCgIC8DqABz4LvwgPIAQGoAwHIA8sEqgSPAk_Qp5ZAMJ6c_sD9NEjsuLGcChJTd0sItUbeDccrS-IiWPqCU3GQtf3vCRDdNUlmDx9aueoaws4E9gQT4M_WmlSmVf_to6rhNlQubhvO2FZ5L7uGYTc7l2YVZKPc_v_LG5gIl0UYrUJJlmjEoKNC_cEQA77gYt8WFmcKjCr2j09O9NAzbtHBnNRiVv2qjZbHNJabXb0ff4gUIg61bLBqoUqNsreBLcb5DVnv0foWPg-MiOOmrFpGhR1E7A7-EN9w-r_cBs1JuTsWgFGDcuqLuWNzf8DG-N7AjJOb1jAwdVsP-QNPQGnLdDQNVPL0EuQ1Zg8GBBCC0VjJ101OeEvPg6ngLGhxlnJ5WuR4-ufE69HABIr205PwBYgFyYKhuluAB-iLgzmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB7rwsQKoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgH2LaxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WJnaroTipJgDYAGxCQ8utIVACbpOgAoBmAsByAsBogwLKgYKBPbysQKQAQGqDQJJTsgNAeoNEwjGla-E4qSYAxWFGmYEHd71EhDwDQKIDgnYEw3QFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxMjA5NjUyODQ4UAa6FwYIATgBSAGqGBcJAAAAAOB4_kASCjEyMDk2NTI4NDgYAbIYCRICvlAYASIBANAYAegYAYAZA8IZAggB&ae=1&gclid=EAIaIQobChMIoZKvhOKkmAMVhRpmBB3e9RIQEAEYASAAEgJpdvD_BwE&num=1&cid=CAQSsgIAogo4deKYTkGD-A21bLJnOjRBUd7ZUM8CFZugzh1wfbZONiM3I4j-FEyIokJkSAf70wUuGRJRUg_0rzuEr7lUjxSwE8bxgiaeTwVzBAwBxjk3Kd9pAqg6MoaUA5K3Yjc_YeKFDG6mjGtHBrcD1v7Zv3wSzHM7Dj3jQL17oQ_Yize8uU7e1IkVXYQCG2vVI_vNTCDcul-LZL9LWOkiz1lgY_SuC4-xncx24vzW1hrF0GHnqb0HCFRNCjKZLikjb84fKGwVsG6ztT0s_1pAxutu1xPlQHG_zfK_Lmcx-Qygib9j7Vy4wOZJL0vzn-660Y3wcIK5UPzdYhrttXicf0nfaL3BUQfgqgq9yLE_-PIxBRN726699fxZ2jdNM5-sq0yXoRhRvk5WrYkRuFuhXhtZ2NoYAQ&sig=AOD64_0lAI-hvf-Wz2JqfYBubEPSjtwEng&rf=1&nb=7&adurl=https://www.altium.com/promotions/orcad-to-agile-teams%3FtrackingId%3Dpm21%26utm_medium%3Dcross-network%26utm_source%3Dgoogle%26utm_campaign%3DADV%257CGOOGLE%257CLEADS%257CDEMAND%257CAltium%2520Agile%2520Teams%257CCOMPETITOR%257C--Orcad%257CIND-EN%257Cv1.0%257C11-25-2026%26gbraid%3D0AAAAADhbwU__vGaLfsn1Oa5JL-iVmYUlq%26utm_content%3D832813908692%26utm_term%3D%26utm_id%3D24549802313%26gad_source%3D5%26gad_campaignid%3D24549802313%26gclid%3DEAIaIQobChMIoZKvhOKkmAMVhRpmBB3e9RIQEAEYASAAEgJpdvD_BwE
+                      - generic [ref=f4e16]: Purchasing, mechanical and managementteams can comment on designs, no CADseat needed.
+                    - link "Open" [ref=f4e17] [cursor=pointer]:
+                      - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=CAChuQrEHa6HpOYW1mNMP3uvLgAG5mqKgiwGIvJunpxawkB8QASC1y79-YOWCgIC8DqABz4LvwgPIAQGoAwHIA8sEqgSPAk_Qp5ZAMJ6c_sD9NEjsuLGcChJTd0sItUbeDccrS-IiWPqCU3GQtf3vCRDdNUlmDx9aueoaws4E9gQT4M_WmlSmVf_to6rhNlQubhvO2FZ5L7uGYTc7l2YVZKPc_v_LG5gIl0UYrUJJlmjEoKNC_cEQA77gYt8WFmcKjCr2j09O9NAzbtHBnNRiVv2qjZbHNJabXb0ff4gUIg61bLBqoUqNsreBLcb5DVnv0foWPg-MiOOmrFpGhR1E7A7-EN9w-r_cBs1JuTsWgFGDcuqLuWNzf8DG-N7AjJOb1jAwdVsP-QNPQGnLdDQNVPL0EuQ1Zg8GBBCC0VjJ101OeEvPg6ngLGhxlnJ5WuR4-ufE69HABIr205PwBYgFyYKhuluAB-iLgzmoB6nrsQKoB6fMsQKoB-LYsQKoB6jtsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB7rwsQKoB6qbsQKoB_7osQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB6--sQKoB5_hsQKoB6brsQKoB9XJG6gH2baxAqgH2LaxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDMIgGEQARifAzIIioKAgICAgAg6D4BAgMCAgICAqIACqIOAGEi9_cE6WJnaroTipJgDYAGxCQ8utIVACbpOgAoBmAsByAsBogwLKgYKBPbysQKQAQGqDQJJTsgNAeoNEwjGla-E4qSYAxWFGmYEHd71EhDwDQKIDgnYEw3QFQGYFgHKFgIKAPgWAYAXAbIXEBgBKgoxMjA5NjUyODQ4UAa6FwYIATgBSAGqGBcJAAAAAOB4_kASCjEyMDk2NTI4NDgYAbIYCRICvlAYASIBANAYAegYAYAZA8IZAggB&ae=1&gclid=EAIaIQobChMIoZKvhOKkmAMVhRpmBB3e9RIQEAEYASAAEgJpdvD_BwE&num=1&cid=CAQSsgIAogo4deKYTkGD-A21bLJnOjRBUd7ZUM8CFZugzh1wfbZONiM3I4j-FEyIokJkSAf70wUuGRJRUg_0rzuEr7lUjxSwE8bxgiaeTwVzBAwBxjk3Kd9pAqg6MoaUA5K3Yjc_YeKFDG6mjGtHBrcD1v7Zv3wSzHM7Dj3jQL17oQ_Yize8uU7e1IkVXYQCG2vVI_vNTCDcul-LZL9LWOkiz1lgY_SuC4-xncx24vzW1hrF0GHnqb0HCFRNCjKZLikjb84fKGwVsG6ztT0s_1pAxutu1xPlQHG_zfK_Lmcx-Qygib9j7Vy4wOZJL0vzn-660Y3wcIK5UPzdYhrttXicf0nfaL3BUQfgqgq9yLE_-PIxBRN726699fxZ2jdNM5-sq0yXoRhRvk5WrYkRuFuhXhtZ2NoYAQ&sig=AOD64_0lAI-hvf-Wz2JqfYBubEPSjtwEng&rf=1&nb=8&adurl=https://www.altium.com/promotions/orcad-to-agile-teams%3FtrackingId%3Dpm21%26utm_medium%3Dcross-network%26utm_source%3Dgoogle%26utm_campaign%3DADV%257CGOOGLE%257CLEADS%257CDEMAND%257CAltium%2520Agile%2520Teams%257CCOMPETITOR%257C--Orcad%257CIND-EN%257Cv1.0%257C11-25-2026%26gbraid%3D0AAAAADhbwU__vGaLfsn1Oa5JL-iVmYUlq%26utm_content%3D832813908692%26utm_term%3D%26utm_id%3D24549802313%26gad_source%3D5%26gad_campaignid%3D24549802313%26gclid%3DEAIaIQobChMIoZKvhOKkmAMVhRpmBB3e9RIQEAEYASAAEgJpdvD_BwE
+                  - generic [ref=f4e19] [cursor=pointer]
+                  - button [ref=f4e24] [cursor=pointer]
+                  - iframe
+          - generic [ref=f1e76]:
+            - generic [ref=f1e77]:
+              - generic [ref=f1e78]:
+                - heading "Dummy Ticket Booking Website" [level=1] [ref=f1e79]
+                - generic [ref=f1e80]: "SkyTrip practice airline: a safe, fake booking flow for automation testing. No real flights or payments."
+              - generic [ref=f1e133]:
+                - generic [ref=f1e134]: Signed in as Test User
+                - button "Log out" [ref=f1e135] [cursor=pointer]
+            - list "Booking steps" [ref=f1e136]:
+              - listitem [ref=f1e137]:
+                - generic [ref=f1e138]: "1"
+                - text: Search
+              - listitem [ref=f1e139]:
+                - generic [ref=f1e140]: "2"
+                - text: Select flight
+              - listitem [ref=f1e141]:
+                - generic [ref=f1e142]: "3"
+                - text: Passengers
+              - listitem [ref=f1e143]:
+                - generic [ref=f1e144]: "4"
+                - text: Seats
+              - listitem [ref=f1e145]:
+                - generic [ref=f1e146]: "5"
+                - text: Payment
+              - listitem [ref=f1e147]:
+                - generic [ref=f1e148]: "6"
+                - text: Confirmation
+            - generic [ref=f1e150]:
+              - heading "Search flights" [active] [level=2] [ref=f1e151]
+              - paragraph [ref=f1e152]: Pick your route, dates and travellers.
+              - radiogroup "Trip type" [ref=f1e153]:
+                - generic [ref=f1e154] [cursor=pointer]:
+                  - radio "One way" [checked] [ref=f1e155]
+                  - generic [ref=f1e156]: One way
+                - generic [ref=f1e157] [cursor=pointer]:
+                  - radio "Round trip" [ref=f1e158]
+                  - generic [ref=f1e159]: Round trip
+              - generic [ref=f1e160]:
+                - generic [ref=f1e161]:
+                  - generic [ref=f1e162]: From
+                  - combobox "From" [ref=f1e163]:
+                    - option "Select origin" [selected]
+                    - option "Delhi (DEL)"
+                    - option "Mumbai (BOM)"
+                    - option "Bengaluru (BLR)"
+                    - option "Chennai (MAA)"
+                    - option "Hyderabad (HYD)"
+                    - option "Kolkata (CCU)"
+                    - option "Goa (GOI)"
+                    - option "Pune (PNQ)"
+                    - option "Dubai (DXB)"
+                    - option "Singapore (SIN)"
+                    - option "London (LHR)"
+                    - option "New York (JFK)"
+                - button "Swap from and to cities" [ref=f1e164] [cursor=pointer]: ⇄
+                - generic [ref=f1e165]:
+                  - generic [ref=f1e166]: To
+                  - combobox "To" [ref=f1e167]:
+                    - option "Select destination" [selected]
+                    - option "Delhi (DEL)"
+                    - option "Mumbai (BOM)"
+                    - option "Bengaluru (BLR)"
+                    - option "Chennai (MAA)"
+                    - option "Hyderabad (HYD)"
+                    - option "Kolkata (CCU)"
+                    - option "Goa (GOI)"
+                    - option "Pune (PNQ)"
+                    - option "Dubai (DXB)"
+                    - option "Singapore (SIN)"
+                    - option "London (LHR)"
+                    - option "New York (JFK)"
+              - generic [ref=f1e168]:
+                - generic [ref=f1e169]:
+                  - generic [ref=f1e170]: Depart date
+                  - textbox "Depart date" [ref=f1e171]
+                - generic [ref=f1e172]:
+                  - generic [ref=f1e173]: Return date
+                  - textbox "Return date" [ref=f1e174]
+                  - generic [ref=f1e175]: Picking a return date makes it a round trip.
+                - generic [ref=f1e176]:
+                  - generic [ref=f1e177]: Class
+                  - combobox "Class" [ref=f1e178]:
+                    - option "Economy" [selected]
+                    - option "Premium economy"
+                    - option "Business"
+              - generic [ref=f1e179]:
+                - generic [ref=f1e180]:
+                  - generic [ref=f1e181]: Adults (12+ yrs)
+                  - combobox "Adults (12+ yrs)" [ref=f1e182]:
+                    - option "1" [selected]
+                    - option "2"
+                    - option "3"
+                    - option "4"
+                    - option "5"
+                    - option "6"
+                    - option "7"
+                    - option "8"
+                    - option "9"
+                - generic [ref=f1e183]:
+                  - generic [ref=f1e184]: Children (2-11 yrs)
+                  - combobox "Children (2-11 yrs)" [ref=f1e185]:
+                    - option "0" [selected]
+                    - option "1"
+                    - option "2"
+                    - option "3"
+                    - option "4"
+                    - option "5"
+                    - option "6"
+                    - option "7"
+                    - option "8"
+                - generic [ref=f1e186]:
+                  - generic [ref=f1e187]: Infants (under 2, on lap)
+                  - combobox "Infants (under 2, on lap)" [ref=f1e188]:
+                    - option "0" [selected]
+                    - option "1"
+                    - option "2"
+                    - option "3"
+                    - option "4"
+              - generic [ref=f1e189]:
+                - generic [ref=f1e190] [cursor=pointer]:
+                  - checkbox "Non-stop flights only" [ref=f1e191]
+                  - text: Non-stop flights only
+                - button "Search flights" [ref=f1e192] [cursor=pointer]
+  - contentinfo "Site" [ref=f1e119]:
+    - generic [ref=f1e120]:
+      - complementary [ref=f1e122]:
+        - paragraph [ref=f1e123]:
+          - link "About Us" [ref=f1e124] [cursor=pointer]:
+            - /url: https://sqatools.in/about-us/
+          - text: ·
+          - link "Contact Us" [ref=f1e125] [cursor=pointer]:
+            - /url: https://sqatools.in/contact-us/
+          - text: ·
+          - link "Privacy Policy" [ref=f1e126] [cursor=pointer]:
+            - /url: https://sqatools.in/privacy-policy/
+          - text: ·
+          - link "DMCA" [ref=f1e127] [cursor=pointer]:
+            - /url: https://sqatools.in/dmca/
+      - generic [ref=f1e128]: © 2026 SQA Tools
+  - button "Scroll back to top" [ref=f1e129] [cursor=pointer]

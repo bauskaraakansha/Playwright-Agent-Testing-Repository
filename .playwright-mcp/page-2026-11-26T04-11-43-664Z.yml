@@ -1,0 +1,360 @@
+- generic [active] [ref=f1e1]:
+  - link "Skip to content" [ref=f1e2] [cursor=pointer]:
+    - /url: "#content"
+  - banner "Site" [ref=f1e3]:
+    - generic [ref=f1e4]:
+      - link [ref=f1e7] [cursor=pointer]:
+        - /url: https://sqatools.in/
+        - img "SQA Tools" [ref=f1e8]
+      - navigation "Primary" [ref=f1e9]:
+        - list [ref=f1e12]:
+          - listitem [ref=f1e13]:
+            - link "Python" [ref=f1e14] [cursor=pointer]:
+              - /url: https://sqatools.in/python-tutorials/
+            - list:
+              - listitem:
+                - link "Python Tutorial":
+                  - /url: https://sqatools.in/python-tutorials/
+              - listitem:
+                - link "Python Practice Exercises":
+                  - /url: https://sqatools.in/python-practice-exercises/
+              - listitem:
+                - link "Basic Programs":
+                  - /url: https://sqatools.in/python-basic-programs/
+              - listitem:
+                - link "If-Else Programs":
+                  - /url: https://sqatools.in/python-if-else-practice-programs/
+              - listitem:
+                - link "Loop Programs":
+                  - /url: https://sqatools.in/python-loops-programs/
+              - listitem:
+                - link "String Programs":
+                  - /url: https://sqatools.in/python-string-programs-exercises-examples/
+              - listitem:
+                - link "List Programs":
+                  - /url: https://sqatools.in/python-list-programs/
+              - listitem:
+                - link "Tuple Programs":
+                  - /url: https://sqatools.in/python-tuple-programs/
+              - listitem:
+                - link "Dictionary Programs":
+                  - /url: https://sqatools.in/python-dictionary-programs/
+              - listitem:
+                - link "Set Programs":
+                  - /url: https://sqatools.in/python-set-programs-exercises/
+              - listitem:
+                - link "Function Programs":
+                  - /url: https://sqatools.in/python-function-programs/
+              - listitem:
+                - link "File Handling Programs":
+                  - /url: https://sqatools.in/python-file-handling-programs/
+              - listitem:
+                - link "OS Module Programs":
+                  - /url: https://sqatools.in/python-os-module-programs-exercises/
+              - listitem:
+                - link "OOPS Programs":
+                  - /url: https://sqatools.in/python-oops-programs-for-practice/
+              - listitem:
+                - link "NumPy Programs":
+                  - /url: https://sqatools.in/python-numpy-programs-exercises/
+              - listitem:
+                - link "Pandas Programs":
+                  - /url: https://sqatools.in/python-pandas-programs-exercises/
+          - listitem [ref=f1e18]:
+            - link "JavaScript" [ref=f1e19] [cursor=pointer]:
+              - /url: https://sqatools.in/javascript-tutorial/
+            - list:
+              - listitem:
+                - link "JavaScript Tutorial":
+                  - /url: https://sqatools.in/javascript-tutorial/
+              - listitem:
+                - link "Install Node.js and VS Code":
+                  - /url: https://sqatools.in/install-javascript-nodejs-vscode/
+              - listitem:
+                - link "JavaScript Practice Programs":
+                  - /url: https://sqatools.in/javascript-variables-practice-programs/
+              - listitem:
+                - link "JavaScript Cheat Sheet":
+                  - /url: https://sqatools.in/javascript-cheat-sheet/
+          - listitem [ref=f1e23]:
+            - link "SQL" [ref=f1e24] [cursor=pointer]:
+              - /url: https://sqatools.in/sql-tutorial/
+            - list:
+              - listitem:
+                - link "SQL Tutorial (69 lessons)":
+                  - /url: https://sqatools.in/sql-tutorial/
+              - listitem:
+                - link "SQL Joins":
+                  - /url: https://sqatools.in/sql-joins-tutorial/
+              - listitem:
+                - link "Window Functions":
+                  - /url: https://sqatools.in/sql-window-functions-tutorial/
+              - listitem:
+                - 'link "Project: E-commerce Sales Analysis"':
+                  - /url: https://sqatools.in/sql-project-ecommerce-sales-analysis/
+              - listitem:
+                - 'link "Project: Library Management"':
+                  - /url: https://sqatools.in/sql-project-library-management-system/
+              - listitem:
+                - 'link "Project: HR & Payroll Analytics"':
+                  - /url: https://sqatools.in/sql-project-hr-payroll-analytics/
+              - listitem:
+                - 'link "Project: Banking Transactions"':
+                  - /url: https://sqatools.in/sql-project-banking-transactions/
+              - listitem:
+                - 'link "Project: QA Test Results Tracker"':
+                  - /url: https://sqatools.in/sql-project-qa-test-results-tracker/
+          - listitem [ref=f1e28]:
+            - link "Automation" [ref=f1e29] [cursor=pointer]:
+              - /url: https://sqatools.in/playwright-tutorial/
+            - list:
+              - listitem:
+                - link "Playwright with TypeScript":
+                  - /url: https://sqatools.in/playwright-tutorial/
+              - listitem:
+                - link "Playwright with Python":
+                  - /url: https://sqatools.in/playwright-python-tutorial/
+              - listitem:
+                - link "Selenium with Python":
+                  - /url: https://sqatools.in/python-selenium-tutorials/
+              - listitem:
+                - link "Playwright Training Notes":
+                  - /url: https://sqatools.in/playwright-training-notes/
+          - listitem [ref=f1e33]:
+            - link "API Testing" [ref=f1e34] [cursor=pointer]:
+              - /url: https://sqatools.in/api-testing-tutorial/
+            - list:
+              - listitem:
+                - link "API Testing Tutorial":
+                  - /url: https://sqatools.in/api-testing-tutorial/
+              - listitem:
+                - link "What Is API Testing?":
+                  - /url: https://sqatools.in/what-is-api-testing/
+              - listitem:
+                - link "HTTP Status Codes":
+                  - /url: https://sqatools.in/http-status-codes/
+              - listitem:
+                - link "Postman Tutorial":
+                  - /url: https://sqatools.in/postman-tutorial/
+              - listitem:
+                - link "SoapUI Tutorial":
+                  - /url: https://sqatools.in/soapui-tutorial/
+              - listitem:
+                - link "API Security Testing (OWASP)":
+                  - /url: https://sqatools.in/api-security-testing-owasp/
+              - listitem:
+                - link "Playwright API Automation":
+                  - /url: https://sqatools.in/playwright-apirequestcontext/
+              - listitem:
+                - link "API Testing Project":
+                  - /url: https://sqatools.in/api-project-user-directory-playwright/
+          - listitem [ref=f1e38]:
+            - link "AI for Testers" [ref=f1e39] [cursor=pointer]:
+              - /url: https://sqatools.in/ai-for-software-testers/
+            - list:
+              - listitem:
+                - link "AI for Software Testers Course":
+                  - /url: https://sqatools.in/ai-for-software-testers/
+              - listitem:
+                - link "Prompt Engineering for Testers":
+                  - /url: https://sqatools.in/prompt-engineering-for-software-testers/
+              - listitem:
+                - link "How to Test AI Applications":
+                  - /url: https://sqatools.in/how-to-test-ai-applications/
+              - listitem:
+                - link "Testing AI Agents":
+                  - /url: https://sqatools.in/testing-ai-agents/
+              - listitem:
+                - link "What Is an MCP Server?":
+                  - /url: https://sqatools.in/what-is-mcp-server-for-testers/
+              - listitem:
+                - link "Build an AI Agent from Scratch":
+                  - /url: https://sqatools.in/build-qa-ai-agent-from-scratch/
+              - listitem:
+                - link "QA Automation AI Agent Project":
+                  - /url: https://sqatools.in/qa-automation-ai-agent-project/
+              - listitem:
+                - link "Claude Architect Certification":
+                  - /url: https://sqatools.in/claude-certification-tutorial/
+              - listitem:
+                - link "Claude Developer Certification":
+                  - /url: https://sqatools.in/claude-developer-certification-tutorial/
+          - listitem [ref=f1e43]:
+            - link "Practice" [ref=f1e44] [cursor=pointer]:
+              - /url: https://sqatools.in/automation-practice-page/
+            - list:
+              - listitem:
+                - link "Automation Practice Page":
+                  - /url: https://sqatools.in/automation-practice-page/
+              - listitem:
+                - link "Playwright Practice":
+                  - /url: https://sqatools.in/playwright-testing-practice/
+              - listitem:
+                - link "API Testing Practice":
+                  - /url: https://sqatools.in/api-testing-practice/
+              - listitem:
+                - link "Dummy E-commerce Website":
+                  - /url: https://sqatools.in/dummy-ecommerce-website/
+              - listitem:
+                - link "Dummy Banking Website":
+                  - /url: https://sqatools.in/dummy-banking-website/
+              - listitem:
+                - link "Dummy Booking Website":
+                  - /url: https://sqatools.in/dummy-booking-website/
+          - listitem [ref=f1e48]:
+            - link "Interview Prep" [ref=f1e49] [cursor=pointer]:
+              - /url: https://sqatools.in/playwright-mock-interview/
+            - list:
+              - listitem:
+                - link "Playwright Mock Interview":
+                  - /url: https://sqatools.in/playwright-mock-interview/
+              - listitem:
+                - link "Playwright Python Mock Interview":
+                  - /url: https://sqatools.in/playwright-python-mock-interview/
+              - listitem:
+                - link "JavaScript Interview Questions":
+                  - /url: https://sqatools.in/javascript-interview-questions-and-answers/
+              - listitem:
+                - link "JavaScript Coding Programs":
+                  - /url: https://sqatools.in/javascript-coding-interview-programs/
+              - listitem:
+                - link "Python MCQ":
+                  - /url: https://sqatools.in/python-mcq-questions/
+              - listitem:
+                - link "SQL Interview Questions":
+                  - /url: https://sqatools.in/sql-mysql-scenario-based-interview-questions/
+              - listitem:
+                - link "Git & GitHub Interview Questions":
+                  - /url: https://sqatools.in/github-interview-questions-answers/
+              - listitem:
+                - link "LLM Testing Interview Questions":
+                  - /url: https://sqatools.in/llm-testing-interview-questions/
+              - listitem:
+                - link "Claude Developer Mock Tests":
+                  - /url: https://sqatools.in/claude-developer-mock-tests/
+              - listitem:
+                - link "ISTQB Sample Papers":
+                  - /url: https://sqatools.in/istqb-ctfl-sample-paper-1/
+          - listitem [ref=f1e53]:
+            - link "More" [ref=f1e54] [cursor=pointer]:
+              - /url: https://sqatools.in/blogs/
+            - list:
+              - listitem:
+                - link "Git & GitHub Tutorial":
+                  - /url: https://sqatools.in/git-github-tutorial/
+              - listitem:
+                - link "GitHub Actions Tutorial":
+                  - /url: https://sqatools.in/github-actions-complete-roadmap/
+              - listitem:
+                - link "Git Cheat Sheet":
+                  - /url: https://sqatools.in/git-cheat-sheet/
+              - listitem:
+                - link "ISTQB Foundation Guide":
+                  - /url: https://sqatools.in/istqb-foundation-level-certification/
+              - listitem:
+                - link "ISTQB Study Plan":
+                  - /url: https://sqatools.in/istqb-ctfl-preparation-guide/
+              - listitem:
+                - link "ISTQB Chapter Notes":
+                  - /url: https://sqatools.in/istqb-ctfl-chapter-1-fundamentals-of-testing/
+              - listitem:
+                - link "Blog":
+                  - /url: https://sqatools.in/blogs/
+              - listitem:
+                - link "Jobs":
+                  - /url: https://sqatools.in/jobs/
+              - listitem:
+                - link "My Dashboard (free login)":
+                  - /url: https://sqatools.in/dashboard/
+              - listitem:
+                - link "⭐ SQA Tools Pro":
+                  - /url: https://sqatools.in/pro/
+                  - img "⭐"
+                  - text: SQA Tools Pro
+  - main [ref=f1e61]:
+    - article [ref=f1e62]:
+      - generic [ref=f1e63]:
+        - heading "Dummy Booking Website" [level=1] [ref=f1e65]
+        - generic [ref=f1e66]:
+          - paragraph [ref=f1e67]:
+            - text: "Practice end-to-end flight booking for automation testing: log in, search flights, pick a flight and seats, enter passenger details and pay with dummy test data. Every element has a stable"
+            - code [ref=f1e68]: id
+            - text: and
+            - code [ref=f1e69]: data-testid
+            - text: for Selenium and Playwright practice.
+          - generic [ref=f1e70]:
+            - generic [ref=f1e71]: Advertisement
+            - insertion [ref=f1e73]:
+              - generic [ref=f1e76]:
+                - heading "These are topics related to the article that might interest you" [level=2] [ref=f1e78]: Discover more
+                - link "Try Cloud Tools" [ref=f1e79] [cursor=pointer]
+                - link "Try Dev Tools" [ref=f1e84] [cursor=pointer]
+                - link "Source Robotics" [ref=f1e89] [cursor=pointer]
+          - generic [ref=f1e94]:
+            - generic [ref=f1e96]:
+              - heading "Dummy Ticket Booking Website" [level=1] [ref=f1e97]
+              - generic [ref=f1e98]: "SkyTrip practice airline: a safe, fake booking flow for automation testing. No real flights or payments."
+            - generic [ref=f1e100]:
+              - generic [ref=f1e101]:
+                - heading "Log in to book" [level=2] [ref=f1e102]
+                - paragraph [ref=f1e103]: Use one of the demo accounts shown on the right.
+                - generic [ref=f1e104]:
+                  - generic [ref=f1e105]: Username
+                  - textbox "Username" [ref=f1e106]
+                - generic [ref=f1e107]:
+                  - generic [ref=f1e108]: Password
+                  - generic [ref=f1e109]:
+                    - textbox "Password" [ref=f1e110]
+                    - button "Show" [ref=f1e111] [cursor=pointer]
+                - generic [ref=f1e113] [cursor=pointer]:
+                  - checkbox "Remember me" [ref=f1e114]
+                  - text: Remember me
+                - button "Log in" [ref=f1e115] [cursor=pointer]
+              - complementary [ref=f1e116]:
+                - heading "Demo login and test data" [level=3] [ref=f1e117]
+                - list [ref=f1e118]:
+                  - listitem [ref=f1e119]:
+                    - text: "Valid user:"
+                    - code [ref=f1e120]: testuser
+                    - text: /
+                    - code [ref=f1e121]: Test@123
+                  - listitem [ref=f1e122]:
+                    - text: "Locked user:"
+                    - code [ref=f1e123]: lockeduser
+                    - text: /
+                    - code [ref=f1e124]: Test@123
+                  - listitem [ref=f1e125]:
+                    - text: "Test card (success):"
+                    - code [ref=f1e126]: 4111 1111 1111 1111
+                    - text: ", any future expiry, CVV"
+                    - code [ref=f1e127]: "123"
+                  - listitem [ref=f1e128]:
+                    - text: "Test card (declined):"
+                    - code [ref=f1e129]: 4000 0000 0000 0002
+                  - listitem [ref=f1e130]:
+                    - text: "UPI:"
+                    - code [ref=f1e131]: success@upi
+                    - text: or
+                    - code [ref=f1e132]: failure@upi
+                  - listitem [ref=f1e133]:
+                    - text: "Promo code:"
+                    - code [ref=f1e134]: SQA100
+                    - text: (₹100 off)
+                - paragraph [ref=f1e135]: Everything runs in your browser. Never enter real card or personal details here.
+  - contentinfo "Site" [ref=f1e137]:
+    - generic [ref=f1e138]:
+      - complementary [ref=f1e140]:
+        - paragraph [ref=f1e141]:
+          - link "About Us" [ref=f1e142] [cursor=pointer]:
+            - /url: https://sqatools.in/about-us/
+          - text: ·
+          - link "Contact Us" [ref=f1e143] [cursor=pointer]:
+            - /url: https://sqatools.in/contact-us/
+          - text: ·
+          - link "Privacy Policy" [ref=f1e144] [cursor=pointer]:
+            - /url: https://sqatools.in/privacy-policy/
+          - text: ·
+          - link "DMCA" [ref=f1e145] [cursor=pointer]:
+            - /url: https://sqatools.in/dmca/
+      - generic [ref=f1e146]: © 2026 SQA Tools
+  - button "Scroll back to top" [ref=f1e147] [cursor=pointer]
